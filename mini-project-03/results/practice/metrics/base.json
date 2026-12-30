@@ -1,0 +1,50 @@
+{
+  "name": "base",
+  "n": 1987,
+  "correct": 0,
+  "accuracy_pct": 0.0,
+  "invalid": 1987,
+  "format_ok_pct": 0.0,
+  "security_n": 144,
+  "missed": 144,
+  "miss_pct": 100.0,
+  "general_n": 1843,
+  "false_security": 0,
+  "false_pct": 0.0,
+  "general_correct": 0,
+  "general_pct": 0.0,
+  "confusion": {
+    "security": {
+      "security": 0,
+      "card": 0,
+      "transaction": 0,
+      "account": 0,
+      "invalid": 144
+    },
+    "card": {
+      "security": 0,
+      "card": 0,
+      "transaction": 0,
+      "account": 0,
+      "invalid": 425
+    },
+    "transaction": {
+      "security": 0,
+      "card": 0,
+      "transaction": 0,
+      "account": 0,
+      "invalid": 1214
+    },
+    "account": {
+      "security": 0,
+      "card": 0,
+      "transaction": 0,
+      "account": 0,
+      "invalid": 204
+    }
+  },
+  "generation_seconds": 17.101,
+  "generation_batch": 32,
+  "generate_peak_gib": 1.4737,
+  "generate_reserved_gib": 1.5996
+}

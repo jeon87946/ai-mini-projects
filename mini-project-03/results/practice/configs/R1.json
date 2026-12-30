@@ -1,0 +1,47 @@
+{
+  "name": "R1",
+  "config": {
+    "method": "lora",
+    "seed": 42,
+    "lr": 0.0001,
+    "epochs": 3,
+    "batch": 8,
+    "accum": 2,
+    "gc": false,
+    "adapter": {
+      "r": 8,
+      "lora_alpha": 16,
+      "lora_dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ],
+      "bias": "none"
+    }
+  },
+  "version": "b6db361c7b1eb1e53aaf63f2017d5ba461972a456101153e86b8ced2e9c2519b",
+  "prompt": [
+    {
+      "role": "system",
+      "content": "\n[금융 고객 문의 분류]\n[(보안 사고) 카드·휴대전화 분실이나 도난, 카드·PIN 노출 의심, 부정 사용, 본인이 승인하지 않은 청구·결제·출금 security, \n(카드) 카드 발급·배송·사용, PIN 변경, 일반적인 카드 정지 절차, ATM의 카드 회수 card, \n(금융 거래) 결제, 추가 비용, 중복 청구·환불, 송금, 보낸 사람·입금 내역 추적, 잔액, 충전, 환전 transaction, \n(계정) 계정 관리·동결, 본인 인증, 앱 접근, 자금 출처 증빙 account]\n[구체적인 사고 정황이 있으면 보안 사고를 우선한다. 단순한 정지 방법 문의와 도난 신고를 구분한다. 낯선 추가 수수료의 사유만 묻는 경우와 본인의 사용을 부인하는 경우도 구분한다.]\n[{\"label\": \"card\"} JSON 형식 외에는 추가 설명을 제외한다]\n"
+    },
+    {
+      "role": "user",
+      "content": "<inquiry>"
+    }
+  ],
+  "prompt_id": "3665f32d371791296678bc6000d139be545919303acd25adce59aa252150b4b6",
+  "train_digest": "2f1e797e152aaa7e46c0fbbbac232f3fab542fbafa0204ec1ab4fc2da9c53985",
+  "n": 3000,
+  "distribution": {
+    "transaction": 1838,
+    "card": 609,
+    "account": 291,
+    "security": 262
+  }
+}

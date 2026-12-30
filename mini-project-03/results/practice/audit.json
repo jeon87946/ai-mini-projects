@@ -1,0 +1,58 @@
+[
+  {
+    "id": "train-01485",
+    "text": "Help! I lost my card!",
+    "intent": "lost_or_stolen_card",
+    "label": "security",
+    "decision": "keep",
+    "reason": "카드 분실 신고"
+  },
+  {
+    "id": "train-01516",
+    "text": "My card was lost on vacation, I don't know where it is. Can you help me take care of this immediately?",
+    "intent": "lost_or_stolen_card",
+    "label": "security",
+    "decision": "keep",
+    "reason": "휴가 중 카드 분실 및 긴급 대응 요청"
+  },
+  {
+    "id": "train-04682",
+    "text": "There is a direct debit fee in the App that I didn't do.",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "keep",
+    "reason": "본인이 진행하지 않은 자동이체 수수료 관련 문의"
+  },
+  {
+    "id": "train-04792",
+    "text": "Why is there a direct debit fee in the App when I didn't do it?",
+    "intent": "direct_debit_payment_not_recognised",
+    "label": "security",
+    "decision": "keep",
+    "reason": "본인이 진행하지 않은 자동이체 수수료 관련 문의"
+  },
+  {
+    "id": "train-01507",
+    "text": "Could you please freeze my card immediately?",
+    "intent": "lost_or_stolen_card",
+    "label": "security",
+    "decision": "card",
+    "reason": "구체적인 사고 정황이 없는 카드 정지 요청"
+  },
+  {
+    "id": "train-03564",
+    "text": "How do I find out how or where this transaction on my account came from?",
+    "intent": "card_payment_not_recognised",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "구체적인 사고 정황이 없는 거래 내역 추적 문의"
+  },
+  {
+    "id": "train-01476",
+    "text": "Has there been any activity on my card today?",
+    "intent": "lost_or_stolen_card",
+    "label": "security",
+    "decision": "transaction",
+    "reason": "구체적인 사고 정황이 없는 카드 거래 내역 확인 문의"
+  }
+]
