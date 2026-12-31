@@ -1,0 +1,103 @@
+{
+  "before": "R1_e3",
+  "after": "R2_e3",
+  "counts": {
+    "fixed": 11,
+    "regressed": 11,
+    "still_wrong": 43,
+    "recovered": 3,
+    "new_miss": 3,
+    "fp_removed": 2,
+    "fp_added": 1
+  },
+  "ids": {
+    "fixed": [
+      "train-01272",
+      "train-03509",
+      "train-04982",
+      "train-05067",
+      "train-05364",
+      "train-05372",
+      "train-06930",
+      "train-06951",
+      "train-07836",
+      "train-08208",
+      "train-09532"
+    ],
+    "regressed": [
+      "train-02911",
+      "train-03549",
+      "train-03618",
+      "train-03647",
+      "train-03831",
+      "train-04281",
+      "train-06379",
+      "train-06570",
+      "train-07890",
+      "train-09882",
+      "train-09920"
+    ],
+    "still_wrong": [
+      "train-00582",
+      "train-00599",
+      "train-00659",
+      "train-00699",
+      "train-01033",
+      "train-01056",
+      "train-01323",
+      "train-01354",
+      "train-01481",
+      "train-01706",
+      "train-01715",
+      "train-01817",
+      "train-02688",
+      "train-02797",
+      "train-02922",
+      "train-03090",
+      "train-03468",
+      "train-03513",
+      "train-03607",
+      "train-03821",
+      "train-04099",
+      "train-04644",
+      "train-04665",
+      "train-04767",
+      "train-04994",
+      "train-05290",
+      "train-05837",
+      "train-05911",
+      "train-06356",
+      "train-06511",
+      "train-06516",
+      "train-06517",
+      "train-06697",
+      "train-06828",
+      "train-08055",
+      "train-08148",
+      "train-08845",
+      "train-09191",
+      "train-09439",
+      "train-09939",
+      "train-09964",
+      "train-09966",
+      "train-09978"
+    ],
+    "recovered": [
+      "train-05364",
+      "train-06930",
+      "train-06951"
+    ],
+    "new_miss": [
+      "train-03549",
+      "train-03618",
+      "train-03647"
+    ],
+    "fp_removed": [
+      "train-03509",
+      "train-05372"
+    ],
+    "fp_added": [
+      "train-09439"
+    ]
+  }
+}
